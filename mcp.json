@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "linkall": {
+            "headers": {
+                "Authorization": "Bearer YOUR_LINKALL_API_KEY"
+            },
+            "type": "http",
+            "url": "https://post.waitwellapps.com/mcp"
+        }
+    }
+}
