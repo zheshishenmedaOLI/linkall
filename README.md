@@ -1,5 +1,7 @@
 # LinkAll
+[![LinkAll | Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1383937&theme=light)](https://www.producthunt.com/products/linkall?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-featured)
 
+**We're live on Product Hunt!** If LinkAll helps you, please [upvote LinkAll on Product Hunt](https://www.producthunt.com/products/linkall).
 **Publish once. Post to all your platforms.**
 
 LinkAll is a hosted unified posting API and MCP server for AI agents and creators. Connect **your own** YouTube, TikTok, X, Facebook, and Instagram accounts, then publish from one API call, one MCP tool call, or the web console.
@@ -9,6 +11,7 @@ LinkAll is a hosted unified posting API and MCP server for AI agents and creator
 - Website / console: https://post.waitwellapps.com
 - Terms: https://post.waitwellapps.com/terms
 - Privacy: https://post.waitwellapps.com/privacy
+- Product Hunt: https://www.producthunt.com/products/linkall
 - Support: support@waitwellapps.com
 
 ## How it works
